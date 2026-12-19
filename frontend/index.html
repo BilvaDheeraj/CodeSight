@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f8ff" />
+    <meta
+      name="description"
+      content="CodeSight — Enterprise Read-Only Engineering PR Reviewer powered by Hindsight Agent Memory, Commit-Pinned Hybrid RAG, and Deterministic-First Verification."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>CodeSight — Memory-Driven Engineering PR Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("codesight-theme");
+          if (saved === "dark") {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (e) {
+          document.documentElement.classList.remove("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f6f8ff] text-slate-900 dark:bg-[#030712] dark:text-slate-100 antialiased selection:bg-indigo-500/25 selection:text-indigo-900 dark:selection:text-indigo-100 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
